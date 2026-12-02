@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-18T17:47:30.702Z",
+  "atualizadoEm": "2026-12-02T13:34:06.016Z",
   "abas": {
     "Em andamento": [
       {
@@ -58,25 +58,6 @@
         "5º Etapa início": "-",
         "5º Etapa fim": "-",
         "sigla": "TRF6"
-      },
-      {
-        "Id": "554227",
-        "Dat. entrada": "04/09/2026 13:46:47",
-        "Tribunal": "Tribunal de Justiça do Estado do Paraná",
-        "Concurso": "Concurso Público para Ingresso na Carreira da Magistratura",
-        "Dat. publicação edital": "24/11/2025",
-        "Acompanhar edital": "clique aqui...",
-        "Enam substitui 1º etapa": "Não",
-        "Prova objetiva": "22/02/2026",
-        "2º Etapa início": "10/05/2026",
-        "2º Etapa fim": "11/05/2026",
-        "3º Etapa início": "15/09/2026",
-        "3º Etapa fim": "19/10/2026",
-        "4º Etapa início": "08/11/2026",
-        "4º Etapa fim": "23/11/2026",
-        "5º Etapa início": "23/11/2026",
-        "5º Etapa fim": "01/12/2026",
-        "sigla": "TJPR"
       },
       {
         "Id": "555198",
@@ -478,6 +459,25 @@
         "5º Etapa início": "11/11/2026",
         "5º Etapa fim": "17/11/2026",
         "sigla": "TJSP"
+      },
+      {
+        "Id": "554227",
+        "Dat. entrada": "04/09/2026 13:46:47",
+        "Tribunal": "Tribunal de Justiça do Estado do Paraná",
+        "Concurso": "Concurso Público para Ingresso na Carreira da Magistratura",
+        "Dat. publicação edital": "24/11/2025",
+        "Acompanhar edital": "clique aqui...",
+        "Enam substitui 1º etapa": "Não",
+        "Prova objetiva": "22/02/2026",
+        "2º Etapa início": "10/05/2026",
+        "2º Etapa fim": "11/05/2026",
+        "3º Etapa início": "15/09/2026",
+        "3º Etapa fim": "19/10/2026",
+        "4º Etapa início": "08/11/2026",
+        "4º Etapa fim": "23/11/2026",
+        "5º Etapa início": "23/11/2026",
+        "5º Etapa fim": "01/12/2026",
+        "sigla": "TJPR"
       },
       {
         "Id": "554309",
